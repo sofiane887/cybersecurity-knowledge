@@ -113,6 +113,8 @@ Programming languages and scripting environments used to automate repetitive tas
 * Python
 * Bash
 * PowerShell
+* C language
+* js
 
 ---
 
